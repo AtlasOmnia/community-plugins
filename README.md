@@ -133,6 +133,7 @@ Every entry below was verified against a public repository containing a native H
 
 | Plugin | Description | Author |
 |--------|-------------|--------|
+| [FinShield Sandbox for Hermes](https://github.com/finogeeks/finsafe/tree/main/integrations/hermes/windows) | Windows AppContainer sandbox for the Hermes execution Host, with preparation and protection status in Desktop. Requires its native runtime; network controls use FinShield Personal. | [@finogeeks](https://github.com/finogeeks) |
 | [Chthonios Lock](https://github.com/iacker/hermes-chthonios) | Desktop controls for sealing and unlocking a Hermes profile's credentials at rest. | [@iacker](https://github.com/iacker) |
 | [VRChat Monitor](https://github.com/ggg123124/vrchat-assistant) | Desktop pane for a local VRChat monitoring and automation service; requires a separately configured VRChat account. | [@ggg123124](https://github.com/ggg123124) |
 
